@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Airpods Website</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="pwd.css">
+     <link rel="stylesheet" href="myacc.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+
+    <!-- Logo -->
+    <div class="logo-section">
+        <img src="Images/log.png" alt="Logo" class="logo-img">
+    </div>
+
+    <!-- Center menu + search -->
+    <div class="center-section">
+        <nav class="menu">
+            <a href="home.html">Home</a>
+            <a href="product.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="blog.html"></a>Blogs</a>
+            <a href="contact.html">Contact us</a>
+            <a href="about.html">About us</a>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+            <i class="fa fa-search"></i>
+        </div>
+    </div>
+
+    <!-- Icons -->
+    <div class="icons">
+        <div class="profile-wrapper">
+        <img src="Images/Photo by Clem Onojeghuo.png"
+             class="profile"
+             id="profileBtn">
+        <!-- Profile Dropdown -->
+
+    
+
+    <div class="profile-dropdown" id="profileMenu">
+        <h4>My Accounts</h4>
+        <hr>
+
+        <a href="myacc.html">Account Information</a>
+        <a href="myorder.html">My order</a>
+        <a href="trackorder.html">Tracking order</a>
+        <a href="pwd.html">Password Manager</a>
+        <a href="logout.html" class="logout">Logout</a>
+    </div>
+</div>
+
+        <i class="fa-regular fa-heart" onclick="window.location.href='whishlist.html'"></i>
+        <i class="fa-solid fa-cart-shopping" onclick="window.location.href='cart.html'"></i>
+          <i class="fa-regular fa-bell bell-icon" id="bellBtn"></i>
+
+    <!-- Notification Dropdown -->
+    <div class="notification-dropdown" id="notificationBox">
+        <h4>📢 Sales & Offers Notifications</h4>
+        <ul>
+            <li>🔥 <strong>Big Offer:</strong> Grab your AirPad today with up to <strong>30% OFF!</strong></li>
+            <li>⏰ Hurry! Limited-time deal on AirPad products.</li>
+            <li>🛍️ Your cart is waiting – don’t miss out on your AirPad.</li>
+        </ul>
+    </div>
+    </div>
+
+</header>
+
+<section class="my-account">
+    <h2>My Account</h2>
+
+    <div class="account-wrapper">
+
+        <!-- LEFT MENU -->
+        <div class="account-menu">
+            <button class="menu-btn">Personal Information</button>
+            <button class="menu-btn">My Order</button>
+            <button class="menu-btn active">Password Manager</button>
+            <button class="menu-btn">Logout</button>
+        </div>
+
+        <!-- RIGHT PASSWORD FORM -->
+        <div class="account-content">
+            <form class="password-form">
+
+                <div class="form-group full">
+                    <label>Password*</label>
+                    <input type="password" placeholder="Enter Password">
+                    <a href="#" class="forgot-link">Forget Password</a>
+                </div>
+
+                <div class="form-group full">
+                    <label>New Password*</label>
+                    <input type="password" placeholder="Enter Password">
+                </div>
+
+                <div class="form-group full">
+                    <label>Confirm New Password</label>
+                    <input type="password" placeholder="Enter Password">
+                </div>
+
+                <button type="submit" class="update-btn">
+                    Update Password
+                </button>
+
+            </form>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+
+<footer class="footer">
+    <div class="footer-top">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+            <img src="Images/log.png" alt="Airnew Logo">
+            
+        </div>
+
+        <!-- Customer Service -->
+        <div class="footer-col">
+            <h4>Customer service</h4>
+            <a href="#">My Account</a>
+            <a href="#">Checkup</a>
+            <a href="#">FAQ</a>
+            <a href="#">Return</a>
+        </div>
+
+        <!-- Company -->
+        <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">About us</a>
+            <a href="#">Blogs</a>
+            <a href="#">Contact us</a>
+            <a href="#">policy</a>
+        </div>
+
+        <!-- Information -->
+        <div class="footer-col">
+            <h4>Our information</h4>
+            <a href="#">Privacy</a>
+            <a href="#">Terms & Condition</a>
+            <a href="#">Customer Feed back</a>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <p>Mobile: 123-456-789</p>
+            <p>Email: Airnew@gmail.com</p>
+            <p>Address : 12, north city -001</p>
+
+            <div class="social-icons">
+                <i class="fa-brands fa-whatsapp"></i>
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 airnew.co. All rights reserved.</p>
+        <p>Terms & Conditions | Privacy Policy</p>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

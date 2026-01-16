@@ -1,0 +1,143 @@
+/* PRODUCT HERO SECTION */
+.product-hero {
+    display: flex;
+    width: 100%;
+    height: 420px;
+    background: #f5f6f8;
+    border: 1px solid black;
+}
+
+.product-left,
+.product-right {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-right img {
+    width: 320px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .product-hero {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .product-left,
+    .product-right {
+        width: 100%;
+    }
+
+    .product-right img {
+        width: 240px;
+        margin: 30px 0;
+    }
+}
+/* CATEGORIES */
+.categories {
+    padding: 60px 40px;
+    background: #fff;
+}
+
+.categories h2 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 20px;
+    text-transform: lowercase;
+}
+
+.filter-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 21px;
+    margin-bottom: 40px;
+    cursor: pointer;
+    font-size: 700;
+}
+
+.categories-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.category-card {
+    width: 260px;
+    border: 1px solid #000;
+    border-radius: 12px;
+    padding: 18px;
+    position: relative;
+    text-align: center;
+}
+
+.category-card h4 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.category-card img {
+    width: 150px;
+    margin: 20px auto;
+    display: block;
+}
+
+.offer {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.wishlist {
+    position: absolute;
+    right: 16px;
+    top: 16px;
+    font-size: 20px;
+    color: #2b6cff;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.buy-btn {
+    background: #2b6cff;
+    color: #fff;
+    border: none;
+    padding: 7px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.buy-btn:hover {
+    background: #1f57cc;
+}
+
+.buyers {
+    display: flex;
+}
+
+.buyers img {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    margin-left: -8px;
+}

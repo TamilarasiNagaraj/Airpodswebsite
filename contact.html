@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Airpods Website</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="contact.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+
+    <!-- Logo -->
+    <div class="logo-section">
+        <img src="Images/log.png" alt="Logo" class="logo-img">
+    </div>
+
+    <!-- Center menu + search -->
+    <div class="center-section">
+        <nav class="menu">
+            <a href="home.html" >Home</a>
+            <a href="product.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="blog.html"></a>Blogs</a>
+            <a href="contact.html" class="active">Contact us</a>
+            <a href="about.html">About us</a>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+            <i class="fa fa-search"></i>
+        </div>
+    </div>
+
+    <!-- Icons -->
+      <div class="icons">
+        <div class="profile-wrapper">
+        <img src="Images/Photo by Clem Onojeghuo.png"
+             class="profile"
+             id="profileBtn">
+        <!-- Profile Dropdown -->
+
+    
+
+    <div class="profile-dropdown" id="profileMenu">
+        <h4>My Accounts</h4>
+        <hr>
+
+        <a href="myacc.html">Account Information</a>
+        <a href="myorder.html">My order</a>
+        <a href="trackorder.html">Tracking order</a>
+        <a href="pwd.html">Password Manager</a>
+        <a href="logout.html" class="logout">Logout</a>
+    </div>
+</div>
+
+        <i class="fa-regular fa-heart" onclick="window.location.href='whishlist.html'"></i>
+        <i class="fa-solid fa-cart-shopping" onclick="window.location.href='cart.html'"></i>
+          <i class="fa-regular fa-bell bell-icon" id="bellBtn"></i>
+
+    <!-- Notification Dropdown -->
+    <div class="notification-dropdown" id="notificationBox">
+        <h4>📢 Sales & Offers Notifications</h4>
+        <ul>
+            <li>🔥 <strong>Big Offer:</strong> Grab your AirPad today with up to <strong>30% OFF!</strong></li>
+            <li>⏰ Hurry! Limited-time deal on AirPad products.</li>
+            <li>🛍️ Your cart is waiting – don’t miss out on your AirPad.</li>
+        </ul>
+    </div>
+    </div>
+
+</header>
+
+<section class="contact-section">
+    <h2>Contact us</h2>
+
+    <div class="contact-box">
+
+        <!-- Left Image -->
+        <div class="contact-image">
+            <img src="Images/image 101.png" alt="Customer Support Team">
+        </div>
+
+        <!-- Right Content -->
+        <div class="contact-content">
+            <p>
+                <strong>Have questions about AirPad?</strong>
+                Need support or want to partner with us?<br>
+                Our team is ready to assist you anytime.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact-details">
+    <div class="contact-wrapper">
+
+        <!-- LEFT CONTENT -->
+        <div class="contact-info">
+            <p class="contact-intro">
+                We’re here to help you with your product needs, questions, or special requests.
+                Whether you're tracking an order, need help choosing the perfect Airpads,
+                or want something custom-made — we’d love to hear from you!
+            </p>
+
+            <div class="info-block">
+                <h4>Phone Support <i class="fa-solid fa-phone"></i></h4>
+                <p>+91 98765 43210 (Mon–Sat, 9 AM – 7 PM IST)</p>
+            </div>
+
+            <div class="info-block">
+                <h4>Email Support <i class="fa-solid fa-envelope"></i></h4>
+                <p>
+                    support@airpad.com (For product queries & help)<br>
+                    business@airpad.com (For partnerships & collaborations)
+                </p>
+            </div>
+
+            <div class="info-block">
+                <h4>Follow on :</h4>
+                <div class="social-links">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+                <p class="social-text">
+                    [Facebook] | [Instagram] | [Twitter] | [YouTube]
+                </p>
+            </div>
+        </div>
+
+        <!-- RIGHT FORM -->
+        <div class="contact-form">
+            <form>
+                <label>Name</label>
+                <input type="text" placeholder="Enter your name">
+
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email">
+
+                <label>Message</label>
+                <textarea placeholder="Enter your message"></textarea>
+
+                <button type="submit">SEND</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+
+
+<footer class="footer">
+    <div class="footer-top">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+            <img src="Images/log.png" alt="Airnew Logo">
+            
+        </div>
+
+        <!-- Customer Service -->
+        <div class="footer-col">
+            <h4>Customer service</h4>
+            <a href="#">My Account</a>
+            <a href="#">Checkup</a>
+            <a href="#">FAQ</a>
+            <a href="#">Return</a>
+        </div>
+
+        <!-- Company -->
+        <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">About us</a>
+            <a href="#">Blogs</a>
+            <a href="#">Contact us</a>
+            <a href="#">policy</a>
+        </div>
+
+        <!-- Information -->
+        <div class="footer-col">
+            <h4>Our information</h4>
+            <a href="#">Privacy</a>
+            <a href="#">Terms & Condition</a>
+            <a href="#">Customer Feed back</a>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <p>Mobile: 123-456-789</p>
+            <p>Email: Airnew@gmail.com</p>
+            <p>Address : 12, north city -001</p>
+
+            <div class="social-icons">
+                <i class="fa-brands fa-whatsapp"></i>
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 airnew.co. All rights reserved.</p>
+        <p>Terms & Conditions | Privacy Policy</p>
+    </div>
+</footer>
+
+</body>
+</html>

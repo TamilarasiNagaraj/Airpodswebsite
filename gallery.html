@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Airpods Website</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="gallery.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+
+    <!-- Logo -->
+    <div class="logo-section">
+        <img src="Images/log.png" alt="Logo" class="logo-img">
+    </div>
+
+    <!-- Center menu + search -->
+    <div class="center-section">
+        <nav class="menu">
+            <a href="home.html" >Home</a>
+            <a href="product.html">Products</a>
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="blog.html"></a>Blogs</a>
+            <a href="contact.html">Contact us</a>
+            <a href="about.html">About us</a>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+            <i class="fa fa-search"></i>
+        </div>
+    </div>
+
+    <!-- Icons -->
+      <div class="icons">
+        <div class="profile-wrapper">
+        <img src="Images/Photo by Clem Onojeghuo.png"
+             class="profile"
+             id="profileBtn">
+        <!-- Profile Dropdown -->
+
+    
+
+    <div class="profile-dropdown" id="profileMenu">
+        <h4>My Accounts</h4>
+        <hr>
+
+        <a href="myacc.html">Account Information</a>
+        <a href="myorder.html">My order</a>
+        <a href="trackorder.html">Tracking order</a>
+        <a href="pwd.html">Password Manager</a>
+        <a href="logout.html" class="logout">Logout</a>
+    </div>
+</div>
+
+        <i class="fa-regular fa-heart" onclick="window.location.href='whishlist.html'"></i>
+        <i class="fa-solid fa-cart-shopping" onclick="window.location.href='cart.html'"></i>
+          <i class="fa-regular fa-bell bell-icon" id="bellBtn"></i>
+
+    <!-- Notification Dropdown -->
+    <div class="notification-dropdown" id="notificationBox">
+        <h4>📢 Sales & Offers Notifications</h4>
+        <ul>
+            <li>🔥 <strong>Big Offer:</strong> Grab your AirPad today with up to <strong>30% OFF!</strong></li>
+            <li>⏰ Hurry! Limited-time deal on AirPad products.</li>
+            <li>🛍️ Your cart is waiting – don’t miss out on your AirPad.</li>
+        </ul>
+    </div>
+    </div>
+
+</header>
+<section class="airpad-gallery">
+
+    <h2>Our Airpad Gallery</h2>
+    <p class="gallery-subtitle">
+        Discover the sleek design, premium build, and ultimate comfort of AirPad
+        through our curated gallery.
+    </p>
+
+    <div class="gallery-content">
+        <!-- Left Text -->
+        <div class="gallery-text">
+            <div class="gallery-block">
+                <h4>In-Use Gallery</h4>
+                <p>
+                    Stay Connected Anytime, Anywhere<br>
+                    AirPad Moves With Your Lifestyle
+                </p>
+            </div>
+
+            <div class="gallery-block">
+                <h4>Close-up Details</h4>
+                <p>
+                    Precision Engineering, Inside & Out<br>
+                    Every Curve Designed for You
+                </p>
+            </div>
+        </div>
+
+        <!-- Right Image -->
+        <div class="gallery-image">
+            <img src="Images/image 97.png" alt="Airpad In Use">
+        </div>
+    </div>
+
+</section>
+
+<section class="product-showcase">
+    <div class="showcase-container">
+
+        <!-- Left Content -->
+        <div class="showcase-left">
+            <h3>Lifestyle Shots</h3>
+            <p>
+                Seamless Fit for Work, Play & Travel<br>
+                Your Everyday Comfort Partner
+            </p>
+        </div>
+
+        <!-- Center Image -->
+        <div class="showcase-image">
+            <img src="Images/image 88.png" alt="Product Showcase">
+        </div>
+
+        <!-- Right Content -->
+        <div class="showcase-right">
+            <h3>Product Showcase</h3>
+            <p>
+                Minimalist Design, Maximum Impact<br>
+                Crafted for Elegance & Durability
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="product-review-compare">
+
+    <h2 class="compare-title">Airpad 3rd Generation</h2>
+
+    <div class="compare-wrapper">
+
+        <!-- Left Product -->
+        <div class="compare-item">
+            <img src="Images/image 99.png" alt="Airpad Max Pro">
+            <h4>Airpad Max Pro</h4>
+        </div>
+
+        <!-- Center Review -->
+        <div class="compare-review">
+            <h3>Review</h3>
+            <div class="rating">
+                <span class="star">★</span>
+                <span class="score">4.8</span>
+            </div>
+            <p class="review-count">( 345 Reviews )</p>
+        </div>
+
+        <!-- Right Product -->
+        <div class="compare-item">
+            <img src="Images/image 100.png" alt="Airpad Max">
+            <h4>Airpad Max</h4>
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+    <div class="footer-top">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+            <img src="Images/log.png" alt="Airnew Logo">
+            
+        </div>
+
+        <!-- Customer Service -->
+        <div class="footer-col">
+            <h4>Customer service</h4>
+            <a href="#">My Account</a>
+            <a href="#">Checkup</a>
+            <a href="#">FAQ</a>
+            <a href="#">Return</a>
+        </div>
+
+        <!-- Company -->
+        <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">About us</a>
+            <a href="#">Blogs</a>
+            <a href="#">Contact us</a>
+            <a href="#">policy</a>
+        </div>
+
+        <!-- Information -->
+        <div class="footer-col">
+            <h4>Our information</h4>
+            <a href="#">Privacy</a>
+            <a href="#">Terms & Condition</a>
+            <a href="#">Customer Feed back</a>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <p>Mobile: 123-456-789</p>
+            <p>Email: Airnew@gmail.com</p>
+            <p>Address : 12, north city -001</p>
+
+            <div class="social-icons">
+                <i class="fa-brands fa-whatsapp"></i>
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 airnew.co. All rights reserved.</p>
+        <p>Terms & Conditions | Privacy Policy</p>
+    </div>
+</footer>
+
+</body>
+</html>

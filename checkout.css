@@ -1,0 +1,130 @@
+/* CHECKOUT PAGE */
+.checkout-page {
+    padding: 80px 60px;
+    background: #fff;
+}
+
+.checkout-title {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 40px;
+}
+
+/* TOP SUMMARY */
+.checkout-summary {
+    display: flex;
+    gap: 40px;
+    border: 1px solid #aaa;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 50px;
+}
+
+.checkout-product-img img {
+    width: 200px;
+}
+
+.checkout-product-info {
+    width: 30%;
+    font-size: 14px;
+}
+
+.checkout-product-info .price {
+    color: #00a651;
+    font-weight: 600;
+}
+
+/* ORDER SUMMARY */
+.order-summary-box {
+    width: 30%;
+    border: 1px solid #aaa;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.order-summary-box h4 {
+    margin-bottom: 15px;
+}
+
+.summary-row,
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.summary-total {
+    font-weight: 600;
+    color: #00a651;
+    margin-top: 10px;
+}
+
+.pay-btn {
+    margin-top: 15px;
+    width: 100%;
+    background: #2b6cff;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* BILLING FORM */
+.billing-form-box {
+    border: 1px solid #aaa;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.billing-form .form-row {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+
+.billing-form .form-group {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.billing-form .form-group.full {
+    width: 100%;
+}
+
+.billing-form label {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.billing-form input {
+    height: 40px;
+    border-radius: 6px;
+    border: 1px solid #555;
+    padding: 0 10px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 30px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .checkout-summary {
+        flex-direction: column;
+    }
+
+    .checkout-product-info,
+    .order-summary-box {
+        width: 100%;
+    }
+
+    .billing-form .form-row {
+        flex-direction: column;
+    }
+}

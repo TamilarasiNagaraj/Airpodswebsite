@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Airpods Website</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="product.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+
+    <!-- Logo -->
+    <div class="logo-section">
+        <img src="Images/log.png" alt="Logo" class="logo-img">
+    </div>
+
+    <!-- Center menu + search -->
+    <div class="center-section">
+        <nav class="menu">
+            <a href="home.html" >Home</a>
+            <a href="product.html" class="active">Products</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="blog.html"></a>Blogs</a>
+            <a href="contact.html">Contact us</a>
+            <a href="about.html">About us</a>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+            <i class="fa fa-search"></i>
+        </div>
+    </div>
+
+    <!-- Icons -->
+      <div class="icons">
+        <div class="profile-wrapper">
+        <img src="Images/Photo by Clem Onojeghuo.png"
+             class="profile"
+             id="profileBtn">
+        <!-- Profile Dropdown -->
+
+    
+
+    <div class="profile-dropdown" id="profileMenu">
+        <h4>My Accounts</h4>
+        <hr>
+
+        <a href="myacc.html">Account Information</a>
+        <a href="myorder.html">My order</a>
+        <a href="trackorder.html">Tracking order</a>
+        <a href="pwd.html">Password Manager</a>
+        <a href="logout.html" class="logout">Logout</a>
+    </div>
+</div>
+
+        <i class="fa-regular fa-heart" onclick="window.location.href='whishlist.html'"></i>
+        <i class="fa-solid fa-cart-shopping" onclick="window.location.href='cart.html'"></i>
+          <i class="fa-regular fa-bell bell-icon" id="bellBtn"></i>
+
+    <!-- Notification Dropdown -->
+    <div class="notification-dropdown" id="notificationBox">
+        <h4>📢 Sales & Offers Notifications</h4>
+        <ul>
+            <li>🔥 <strong>Big Offer:</strong> Grab your AirPad today with up to <strong>30% OFF!</strong></li>
+            <li>⏰ Hurry! Limited-time deal on AirPad products.</li>
+            <li>🛍️ Your cart is waiting – don’t miss out on your AirPad.</li>
+        </ul>
+    </div>
+    </div>
+
+</header>
+
+<section class="product-hero">
+    <div class="product-left">
+        <img src="Images/image 75.png" alt="AirPods people illustration">
+    </div>
+
+    <div class="product-right">
+        <img src="Images/image 76.png" alt="AirPods with display">
+    </div>
+</section>
+
+<section class="categories">
+    <h2>categories</h2>
+
+    <div class="filter-bar">
+        <span>Filter section</span>
+        <i class="fa-solid fa-chevron-down"></i>
+    </div>
+
+    <div class="categories-grid">
+
+        <!-- Card 1 -->
+        <div class="category-card">
+            <span class="offer">25% Big Offer Coming Soon</span>
+            <i class="fa-regular fa-heart wishlist"></i>
+
+            <h4>Airpad 3rd Generation</h4>
+            <img src="Images/image 77.png" alt="Airpad 3rd Gen">
+            <p class="price">$43</p>
+
+            <div class="card-footer">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <button class="buy-btn" onclick="window.location.href='cart.html'">Buy Now</button>
+
+                <div class="buyers">
+                    <img src="Images/Photo by Clem Onojeghuo.png">
+                    <img src="Images/Photo by Clem Onojeghuo.png">
+                   <img src="Images/Photo by Clem Onojeghuo.png">
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="category-card">
+            <span class="offer">25% Big Offer Coming Soon</span>
+            <i class="fa-regular fa-heart wishlist"></i>
+
+            <h4>Airpad Max</h4>
+            <img src="Images/image 78.png" alt="Airpad Max">
+            <p class="price">$35</p>
+
+            <div class="card-footer">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <button class="buy-btn">Buy Now</button>
+
+                <div class="buyers">
+                    <img src="Images/Photo by Clem Onojeghuo.png">
+                    <img src="Images/Photo by Clem Onojeghuo.png">
+                   <img src="Images/Photo by Clem Onojeghuo.png">
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="category-card">
+            <span class="offer">25% Big Offer Coming Soon</span>
+            <i class="fa-regular fa-heart wishlist"></i>
+
+            <h4>Airpad Max Pro</h4>
+            <img src="Images/image 79.png" alt="Airpad Max Pro">
+            <p class="price">$50</p>
+
+            <div class="card-footer">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <button class="buy-btn" onclick="window.location.href='cart.html'">Buy Now</button>
+
+                <div class="buyers">
+                     <img src="Images/Photo by Clem Onojeghuo.png">
+                    <img src="Images/Photo by Clem Onojeghuo.png">
+                   <img src="Images/Photo by Clem Onojeghuo.png">
+                </div>
+            </div>
+        </div>
+
+    </div>
+<br><br>
+    <div class="categories-grid">
+
+    <!-- Card 4 -->
+    <div class="category-card">
+        <span class="offer">25% Big Offer Coming Soon</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+
+        <h4>Airpad 3rd Generation</h4>
+        <img src="Images/image 80.png" alt="Airpad 3rd Gen">
+        <p class="price">$43</p>
+
+        <div class="card-footer">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <button class="buy-btn" onclick="window.location.href='cart.html'">Buy Now</button>
+
+            <div class="buyers">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="category-card">
+        <span class="offer">25% Big Offer Coming Soon</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+
+        <h4>Airpad Max</h4>
+        <img src="Images/image 81.png" alt="Airpad Max">
+        <p class="price">$35</p>
+
+        <div class="card-footer">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <button class="buy-btn" onclick="window.location.href='cart.html'">Buy Now</button>
+
+            <div class="buyers">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="category-card">
+        <span class="offer">25% Big Offer Coming Soon</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+
+        <h4>Airpad Max Pro</h4>
+        <img src="Images/image 82.png" alt="Airpad Max Pro">
+        <p class="price">$50</p>
+
+        <div class="card-footer">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <button class="buy-btn" onclick="window.location.href='cart.html'">Buy Now</button>
+
+            <div class="buyers">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+            </div>
+        </div>
+    </div>
+
+</div>
+<br><br>
+    <div class="categories-grid">
+
+    <!-- Card 4 -->
+    <div class="category-card">
+        <span class="offer">25% Big Offer Coming Soon</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+
+        <h4>Airpad 3rd Generation</h4>
+        <img src="Images/image 83.png" alt="Airpad 3rd Gen">
+        <p class="price">$43</p>
+
+        <div class="card-footer">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <button class="buy-btn" onclick="window.location.href='cart.html'">Buy Now</button>
+
+            <div class="buyers">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="category-card">
+        <span class="offer">25% Big Offer Coming Soon</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+
+        <h4>Airpad Max</h4>
+        <img src="Images/image 84.png" alt="Airpad Max">
+        <p class="price">$35</p>
+
+        <div class="card-footer">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <button class="buy-btn" onclick="window.location.href='cart.html'">Buy Now</button>
+
+            <div class="buyers">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="category-card">
+        <span class="offer">25% Big Offer Coming Soon</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+
+        <h4>Airpad Max Pro</h4>
+        <img src="Images/image 85.png" alt="Airpad Max Pro">
+        <p class="price">$50</p>
+
+        <div class="card-footer">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <button class="buy-btn" onclick="window.location.href='cart.html'">Buy Now</button>
+
+            <div class="buyers">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+                <img src="Images/Photo by Clem Onojeghuo.png">
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+<footer class="footer">
+    <div class="footer-top">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+            <img src="Images/log.png" alt="Airnew Logo">
+            
+        </div>
+
+        <!-- Customer Service -->
+        <div class="footer-col">
+            <h4>Customer service</h4>
+            <a href="#">My Account</a>
+            <a href="#">Checkup</a>
+            <a href="#">FAQ</a>
+            <a href="#">Return</a>
+        </div>
+
+        <!-- Company -->
+        <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">About us</a>
+            <a href="#">Blogs</a>
+            <a href="#">Contact us</a>
+            <a href="#">policy</a>
+        </div>
+
+        <!-- Information -->
+        <div class="footer-col">
+            <h4>Our information</h4>
+            <a href="#">Privacy</a>
+            <a href="#">Terms & Condition</a>
+            <a href="#">Customer Feed back</a>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <p>Mobile: 123-456-789</p>
+            <p>Email: Airnew@gmail.com</p>
+            <p>Address : 12, north city -001</p>
+
+            <div class="social-icons">
+                <i class="fa-brands fa-whatsapp"></i>
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 airnew.co. All rights reserved.</p>
+        <p>Terms & Conditions | Privacy Policy</p>
+    </div>
+</footer>
+
+</body>
+</html>

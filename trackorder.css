@@ -1,0 +1,119 @@
+/* TRACK ORDER PAGE */
+.track-order-page {
+    padding: 80px 60px;
+    background: #fff;
+}
+
+.track-order-page h2 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+
+.order-status {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Timeline box */
+.order-timeline {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.timeline-step {
+    text-align: center;
+    width: 20%;
+    position: relative;
+}
+
+.timeline-step::after {
+    content: '';
+    position: absolute;
+    top: 14px;
+    right: -50%;
+    width: 100%;
+    height: 2px;
+    background: #ccc;
+}
+
+.timeline-step:last-child::after {
+    display: none;
+}
+
+.dot {
+    width: 14px;
+    height: 14px;
+    background: #ccc;
+    border-radius: 50%;
+    margin: 0 auto 6px;
+}
+
+.timeline-step.active .dot {
+    background: #2b6cff;
+}
+
+.timeline-step p {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.timeline-step small {
+    font-size: 12px;
+    color: #555;
+}
+
+/* Product row */
+.track-product {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.track-product img {
+    width: 90px;
+    margin-right: 30px;
+}
+
+.track-info {
+    width: 30%;
+    font-size: 14px;
+}
+
+.track-info.price {
+    color: #00a651;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .order-timeline {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .timeline-step {
+        width: 100%;
+    }
+
+    .timeline-step::after {
+        display: none;
+    }
+
+    .track-product {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .track-info {
+        width: 100%;
+    }
+}

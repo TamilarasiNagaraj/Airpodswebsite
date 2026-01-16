@@ -1,0 +1,141 @@
+/* CART PAGE */
+.cart-page {
+    padding: 80px 60px;
+    background: #fff;
+}
+
+/* Header */
+.cart-header {
+    display: grid;
+    grid-template-columns: 1.2fr 1.5fr 1fr 1fr;
+    border: 1px solid #aaa;
+    border-radius: 10px;
+    padding: 16px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+/* Item row */
+.cart-item {
+    display: grid;
+    grid-template-columns: 1.2fr 1.5fr 1fr 1fr;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.cart-product img {
+    width: 120px;
+}
+
+.cart-name {
+    font-size: 16px;
+}
+
+/* Quantity */
+.cart-qty {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.cart-qty button {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #000;
+    background: #fff;
+    cursor: pointer;
+}
+
+.cart-price {
+    color: #00a651;
+    font-weight: 600;
+}
+
+/* Bottom section */
+.cart-bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+/* Coupon */
+.cart-coupon {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.cart-coupon input {
+    width: 200px;
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: 1px solid #aaa;
+}
+
+.coupon-btn {
+    background: #2b6cff;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.clear-cart {
+    font-size: 13px;
+    color: #2b6cff;
+    text-decoration: underline;
+}
+
+/* Summary */
+.cart-summary {
+    width: 320px;
+    border: 1px solid #aaa;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.cart-summary h4 {
+    margin-bottom: 15px;
+}
+
+.summary-row,
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.summary-total {
+    color: #00a651;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.checkout-btn {
+    margin-top: 15px;
+    width: 100%;
+    background: #2b6cff;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .cart-header,
+    .cart-item {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .cart-bottom {
+        flex-direction: column;
+        gap: 40px;
+    }
+}
